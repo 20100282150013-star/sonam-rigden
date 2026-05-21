@@ -1,0 +1,6 @@
+name:sonam rigden 
+class:9
+section:A
+school:chapcha middle secondary school 
+dzongkhag:chhukha 
+hobby:i like to play basket ball and football
